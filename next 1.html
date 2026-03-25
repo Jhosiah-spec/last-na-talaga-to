@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Group 5 html</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5e6d3; /* BEIGE */
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        color: #333;
+        animation: fadeIn 1s ease-in;
+    }
+
+    h1 {
+        color: #333;
+        margin-top: 30px;
+        font-size: 2.2rem;
+        letter-spacing: 1px;
+        animation: slideDown 0.8s ease;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+        max-width: 420px;
+        margin: 20px auto;
+    }
+
+    li {
+        background: #ffffff;
+        margin: 10px 0;
+        padding: 12px;
+        border-radius: 8px;
+        border-left: 4px solid #c96c4a;
+        transition: all 0.3s ease;
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeUp 0.5s ease forwards;
+    }
+
+    li:nth-child(1) { animation-delay: 0.2s; }
+    li:nth-child(2) { animation-delay: 0.4s; }
+    li:nth-child(3) { animation-delay: 0.6s; }
+    li:nth-child(4) { animation-delay: 0.8s; }
+    li:nth-child(5) { animation-delay: 1s; }
+    li:nth-child(6) { animation-delay: 1.2s; }
+
+    li:hover {
+        background: #f0d8c0;
+        transform: translateY(-3px);
+        border-left: 4px solid #a0522d;
+    }
+
+    p {
+        max-width: 600px;
+        margin: 15px auto;
+        line-height: 1.5;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    @keyframes slideDown {
+        from { opacity: 0; transform: translateY(-20px);}
+        to { opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeUp {
+        to { opacity: 1; transform: translateY(0);}
+    }
+	
+	/* --- Image Carousel --- */
+.carousel-container {
+    position: relative;
+    width: 800px;
+    height: 400px;
+    overflow: hidden;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.image-carousel {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.image-carousel img {
+    width: 100%; /* Each image takes full width of the container */
+    height: 100%;
+    object-fit: cover;
+    flex-shrink: 0; /* Prevent images from shrinking */
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    z-index: 10;
+}
+
+.carousel-btn:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.prev-carousel {
+    left: 10px;
+}
+
+.next-carousel {
+    right: 10px;
+}
+    </style>
+</head>
+
+<body>
+
+<h1>Members</h1>
+
+<ul>
+    <li>Joaquin Tudlasan - Facilitator</li>
+    <li>Mikaela Legaspi - Scribe</li>
+    <li>Shiaxyna Docot - Spokesperson</li>
+    <li>Joaquin Tudlasan - Spokesperson</li>
+    <li>Raoemi Baljon - Spokesperson</li>
+    <li>Naijhel Batac - Spokesperson</li>
+</ul>
+
+ <section id="carousel-section" class="component-section">
+        <h2>sampple of our product</h2>
+        <div class="carousel-container">
+            <div class="image-carousel" id="image-carousel">
+
+                <img src="https://i.ibb.co/TMbHJgFp/Messenger-creation-AEA21977-4169-492-F-83-C0-0-DB696265703.jpg" alt="Image 3">
+                <img src="https://i.ibb.co/0R5tgqjP/Messenger-creation-D0887547-28-F4-4-E22-9-D79-CFE21-C28-EE2-C.jpg" alt="Image 4">
+            </div>
+            <button class="carousel-btn prev-carousel" id="prev-carousel"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-btn next-carousel" id="next-carousel"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+</body>
+</html>
